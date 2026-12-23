@@ -1,0 +1,17 @@
+.DS_Store
+*.SFcht
+*.sfcht
+*.SFCHT
+*.cht
+*.CHT
+*.chm
+*.CHM
+*.aaf
+*.AAF
+/data/
+/private/
+/target/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
